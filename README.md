@@ -49,7 +49,7 @@ Java | MySQL
 - Student Council Member
 - Research & Development Club Coordinator
 - Astronomy Club Coordinator
-- NSS Participant
+- 
 
 ## 🤝 Connect With Me
 
